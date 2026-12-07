@@ -7,14 +7,20 @@ export default function StructuredData() {
     name: "NewEra Automations",
     url: BASE_URL,
     image: OG_IMAGE,
+    logo: `${BASE_URL}/icon`,
     description:
       "AI automation agency engineering autonomous AI agents, production n8n workflow automation, and CRM lead engines that scale business operations.",
     founder: {
       "@type": "Person",
       name: "Krishna Prajapati",
       jobTitle: "Founder & Chief Automation Architect",
+      url: BASE_URL,
+      sameAs: [
+        "https://www.linkedin.com/in/krishna-prajapati-19834a3bb",
+      ],
     },
     sameAs: [
+      "https://www.linkedin.com/in/krishna-prajapati-19834a3bb",
       "https://wa.me/917078994915",
     ],
     knowsAbout: [

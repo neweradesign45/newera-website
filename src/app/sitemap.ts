@@ -2,6 +2,9 @@ import { MetadataRoute } from 'next';
 import { BASE_URL } from '@/lib/constants';
 import { blogPosts } from '@/data/blog-data';
 
+const STATIC_LAST_MODIFIED = new Date('2026-12-07T00:00:00.000Z');
+const LEGAL_LAST_MODIFIED = new Date('2026-08-01T00:00:00.000Z');
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const blogUrls = blogPosts.map((post) => ({
     url: `${BASE_URL}/blog/${post.slug}`,
@@ -13,58 +16,58 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: BASE_URL,
-      lastModified: new Date(),
+      lastModified: STATIC_LAST_MODIFIED,
       changeFrequency: 'weekly',
       priority: 1,
     },
     {
       url: `${BASE_URL}/blog`,
-      lastModified: new Date(),
+      lastModified: STATIC_LAST_MODIFIED,
       changeFrequency: 'weekly',
       priority: 0.9,
     },
     {
       url: `${BASE_URL}/n8n-automation`,
-      lastModified: new Date(),
+      lastModified: STATIC_LAST_MODIFIED,
       changeFrequency: 'weekly',
       priority: 0.9,
     },
     {
       url: `${BASE_URL}/whatsapp-automation`,
-      lastModified: new Date(),
+      lastModified: STATIC_LAST_MODIFIED,
       changeFrequency: 'weekly',
       priority: 0.9,
     },
     {
       url: `${BASE_URL}/ai-agents`,
-      lastModified: new Date(),
+      lastModified: STATIC_LAST_MODIFIED,
       changeFrequency: 'weekly',
       priority: 0.9,
     },
     {
       url: `${BASE_URL}/crm-automation`,
-      lastModified: new Date(),
+      lastModified: STATIC_LAST_MODIFIED,
       changeFrequency: 'weekly',
       priority: 0.9,
     },
     {
       url: `${BASE_URL}/case-studies`,
-      lastModified: new Date(),
+      lastModified: STATIC_LAST_MODIFIED,
       changeFrequency: 'weekly',
       priority: 0.9,
     },
     ...blogUrls,
     {
       url: `${BASE_URL}/privacy-policy`,
-      lastModified: new Date(),
+      lastModified: LEGAL_LAST_MODIFIED,
       changeFrequency: 'monthly',
-      priority: 0.8,
+      priority: 0.5,
     },
     {
       url: `${BASE_URL}/terms`,
-      lastModified: new Date(),
+      lastModified: LEGAL_LAST_MODIFIED,
       changeFrequency: 'monthly',
-      priority: 0.8,
+      priority: 0.5,
     },
   ];
 }

@@ -1,8 +1,12 @@
 import type { Metadata } from 'next';
+import { BASE_URL } from '@/lib/constants';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | NewEra Automations',
+  title: 'Privacy Policy',
   description: 'Privacy Policy for NewEra Automations. Learn how we collect, use, and protect your data.',
+  alternates: {
+    canonical: `${BASE_URL}/privacy-policy`,
+  },
 };
 
 export default function PrivacyPolicyPage() {

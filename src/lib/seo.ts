@@ -49,11 +49,11 @@ export function generateMetadata({
     publisher: author,
     openGraph: {
       type,
-      locale: 'en_US',
+      locale: 'en_IN',
       url: fullUrl,
       title,
       description,
-      siteName: 'Krishna Prajapati',
+      siteName: 'NewEra Automations',
       images: [
         {
           url: fullImage,

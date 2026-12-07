@@ -19,7 +19,7 @@ import {
 import { FaWhatsapp, FaEnvelope } from "react-icons/fa6";
 
 export const metadata: Metadata = {
-  title: "AI Automation Case Studies & Production Workflows | NewEra Automations",
+  title: "AI Automation Case Studies & Production Workflows",
   description:
     "Explore verified AI automation case studies and production n8n workflows engineered by NewEra Automations. Real client systems, real metrics, and technical breakdowns.",
   keywords: [

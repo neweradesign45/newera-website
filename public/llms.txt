@@ -1,0 +1,30 @@
+# NewEra Automations
+
+> AI Automation Agency & Autonomous Systems Engineering led by Krishna Prajapati (Founder & Chief Automation Architect). Registered MSME in India (UDYAM-UP-06-0030552).
+
+NewEra Automations designs and deploys production-grade n8n workflows, custom LLM-powered AI agents, official WhatsApp Business API qualification bots, and CRM automation pipelines that operate 24/7 with zero manual intervention.
+
+## Official Pages
+- Home: https://www.neweraautomations.com/
+- n8n Automation Services: https://www.neweraautomations.com/n8n-automation
+- AI Agent Development: https://www.neweraautomations.com/ai-agents
+- WhatsApp Business API Automation: https://www.neweraautomations.com/whatsapp-automation
+- CRM & Lead Qualification Automation: https://www.neweraautomations.com/crm-automation
+- Verified Case Studies: https://www.neweraautomations.com/case-studies
+- Engineering Blog & Guides: https://www.neweraautomations.com/blog
+
+## Core Capabilities
+- Self-hosted and cloud n8n workflow orchestration with error triggers, dead-letter retries, and rate-limit handling.
+- Autonomous AI agents powered by OpenAI GPT-4o, Anthropic Claude API, Google Gemini, Groq Whisper (voice transcription), and RAG knowledge bases.
+- WhatsApp Business API lead capture, voice-note parsing, qualification, and instant CRM sync (HubSpot, Zoho, Salesforce, Supabase, Google Sheets).
+- Multi-inbox cold outreach pipelines (Gmail API & Outlook) with reply detection and automated follow-up logic.
+
+## Verified Client Case Studies
+- GT Atelier (London, UK): Automated fashion creator lead discovery and qualification pipeline delivering 439 leads (189 verified emails) within 7 days, saving 30+ hours per week.
+- Pradeep Kumar (SEO Consultant, India): Dual-inbox (Gmail + Outlook) n8n outreach and AI auto-reply engine dispatching 1,800+ emails on autopilot and saving 2-3 hours daily.
+
+## Contact
+- Website: https://www.neweraautomations.com
+- Email: krishna@neweraautomations.com
+- WhatsApp: https://wa.me/917078994915
+- LinkedIn: https://www.linkedin.com/in/krishna-prajapati-19834a3bb

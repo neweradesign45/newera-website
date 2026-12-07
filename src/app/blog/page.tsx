@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { BASE_URL, OG_IMAGE } from "@/lib/constants";
 import { blogPosts } from "@/data/blog-data";
 import { BlogCard } from "@/components/blog/blog-card";
 import Link from "next/link";
@@ -6,8 +7,18 @@ import { ArrowRight } from "lucide-react";
 import GooglePreferredButton from "@/components/common/google-preferred-button";
 
 export const metadata: Metadata = {
-  title: "Blog & Insights | NewEra Automations",
+  title: "Blog & Insights",
   description: "Explore the latest insights on AI agents, business automation, WhatsApp chatbots, and how to scale your business efficiently.",
+  alternates: {
+    canonical: `${BASE_URL}/blog`,
+  },
+  openGraph: {
+    title: "Blog & Insights | NewEra Automations",
+    description: "Explore the latest insights on AI agents, business automation, WhatsApp chatbots, and how to scale your business efficiently.",
+    url: `${BASE_URL}/blog`,
+    siteName: "NewEra Automations",
+    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: "NewEra Automations Blog" }],
+  },
 };
 
 export default function BlogPage() {

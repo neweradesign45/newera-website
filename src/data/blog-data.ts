@@ -257,6 +257,7 @@ At NewEra Automations, we engineer end-to-end sales funnels tailored to your ide
     readTime: "5 min read",
     category: "Sales Automation",
     tags: ["AI Sales Funnel", "Lead Generation", "Conversion Rate"],
+    coverImage: "linear-gradient(135deg, #c93a2a, #1e293b)"
   },
   {
     slug: "real-estate-lead-automation-n8n-whatsapp",

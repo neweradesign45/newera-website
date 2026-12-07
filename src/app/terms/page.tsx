@@ -1,8 +1,12 @@
 import type { Metadata } from 'next';
+import { BASE_URL } from '@/lib/constants';
 
 export const metadata: Metadata = {
-  title: 'Terms of Service | NewEra Automations',
+  title: 'Terms of Service',
   description: 'Terms of Service for NewEra Automations.',
+  alternates: {
+    canonical: `${BASE_URL}/terms`,
+  },
 };
 
 export default function TermsOfServicePage() {
