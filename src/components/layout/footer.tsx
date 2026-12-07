@@ -9,6 +9,7 @@ import {
 } from "react-icons/fa6";
 import { motion, useMotionValue, useSpring } from "framer-motion";
 import { WHATSAPP_LINK, EMAIL, BRAND_NAME } from "@/lib/constants";
+import { trackEvent } from "@/lib/track";
 
 const SocialLink = ({
   href,
@@ -76,6 +77,7 @@ export default function CreativeFooter() {
 
   const handleLetsTalkClick = (e: React.MouseEvent) => {
     e.preventDefault();
+    trackEvent("whatsapp_click", { location: "footer_cta" });
     window.open(WHATSAPP_LINK, "_blank");
   };
 

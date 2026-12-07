@@ -7,6 +7,7 @@ import { WHATSAPP_LINK, EMAIL } from "@/lib/constants";
 import { FaWhatsapp, FaEnvelope } from "react-icons/fa6";
 import { Sparkles, Send, CheckCircle2, User, Phone, Mail, MessageSquare } from "lucide-react";
 import Link from "next/link";
+import { trackEvent } from "@/lib/track";
 
 const PROJECT_TYPES = [
   "Lead Qualification AI",
@@ -86,6 +87,10 @@ const CalBooking = () => {
 
       const result = await response.json();
       if (result.success) {
+        trackEvent("generate_lead", {
+          lead_source: "bottom_audit_form",
+          service_needed: selectedType,
+        });
         setIsSuccess(true);
       } else {
         setErrorMessage(result.message || "Failed to submit. Please message on WhatsApp directly.");
@@ -344,7 +349,12 @@ const CalBooking = () => {
       <div className="relative flex flex-col md:flex-row items-center justify-center gap-4 max-w-2xl mx-auto">
         {/* WhatsApp Card */}
         <div className="w-full md:w-1/2">
-          <Link href={WHATSAPP_LINK} target="_blank" className="block">
+          <Link
+            href={WHATSAPP_LINK}
+            target="_blank"
+            onClick={() => trackEvent("whatsapp_click", { location: "contact_card" })}
+            className="block"
+          >
             <div className="group rounded-2xl border border-white/10 bg-white/[0.02] backdrop-blur-sm p-5 hover:border-green-500/30 hover:bg-green-500/[0.04] transition-all duration-300 cursor-pointer flex items-center gap-4">
               <div className="w-12 h-12 rounded-xl bg-green-500/10 border border-green-500/20 flex items-center justify-center group-hover:bg-green-500/20 transition-colors shrink-0">
                 <FaWhatsapp className="w-6 h-6 text-green-500" />

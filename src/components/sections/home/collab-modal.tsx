@@ -7,6 +7,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { FaWhatsapp } from "react-icons/fa6";
 import { useLenis } from "lenis/react";
+import { trackEvent } from "@/lib/track";
 
 const schema = z.object({
   name: z.string().min(1, "Name is required"),
@@ -135,6 +136,10 @@ export default function CollabModal({ isOpen, onClose }: Props) {
 
       const result = await res.json();
       if (result.success) {
+        trackEvent("generate_lead", {
+          lead_source: "collab_modal",
+          service_needed: selectedType || "Custom Automation",
+        });
         setIsSuccess(true);
       } else {
         setSubmitError(true);
